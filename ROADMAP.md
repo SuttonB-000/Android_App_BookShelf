@@ -17,10 +17,10 @@ Build an Android app that searches Google Books, retrieves book details and cove
 
 ### 2. Implement Google Books data access
 
-- [ ] Define serializable/API models for volume search results and volume details, including volume ID, title, and thumbnail URL.
-- [ ] Define a Retrofit service for searching volumes (`/volumes?q=...`) and fetching a volume by ID (`/volumes/{id}`).
-- [ ] Create a repository interface and production network implementation; the running app should make real HTTP requests to the Google Books API through Retrofit. Fetch search IDs, then request each volume's details using coroutines.
-- [ ] Normalize cover image links to HTTPS and safely handle missing titles or thumbnails.
+- [x] Define Gson/API models for volume search results and volume details, including volume ID, title, and thumbnail URL.
+- [x] Define a Retrofit service for searching volumes (`/volumes?q=...`) and fetching a volume by ID (`/volumes/{id}`).
+- [x] Create a repository interface and production network implementation; the running app should make real HTTP requests to the Google Books API through Retrofit. Fetch search IDs, then request each volume's details using coroutines.
+- [x] Normalize cover image links to HTTPS and safely handle missing titles or thumbnails.
 
 ### 3. Build the bookshelf experience
 
